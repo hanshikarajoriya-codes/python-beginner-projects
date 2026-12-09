@@ -9,3 +9,4 @@ print(name, type(name))
 print(age, type(age))
 print(percentage, type(percentage))
 print(is_student, type(is_student))
+
