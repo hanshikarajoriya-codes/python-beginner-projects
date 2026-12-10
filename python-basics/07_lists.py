@@ -32,8 +32,6 @@ print("cherry" in fruits)
 for f in fruits:
     print(f)
 
-
-
 Output:
 ['apple', 'banana', 'cherry']
 3
