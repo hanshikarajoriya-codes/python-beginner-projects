@@ -10,3 +10,9 @@ print(age, type(age))
 print(percentage, type(percentage))
 print(is_student, type(is_student))
 
+
+#Output:
+Hanshika <class 'str'>
+18 <class 'int'>
+85.5 <class 'float'>
+True <class 'bool'>
