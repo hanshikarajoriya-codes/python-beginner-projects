@@ -18,3 +18,16 @@ print(age == 21)
 print(is_student and has_job)
 print(is_student or has_job)
 print(not has_job)
+
+#Output:
+True False
+<class 'bool'>
+True False
+True False
+True False
+False
+True
+False
+False
+True
+True
