@@ -78,8 +78,6 @@ Author
 
 Hanshika Rajoriya
 
-GitHub: 
-
 IT Diploma Student | Aspiring Generative AI Developer
 
 Thank you for visiting my repository! ⭐
